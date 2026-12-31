@@ -1,5 +1,7 @@
 # Outlet Complain Log Book
 
+**Apps developed by Rangpur Team**
+
 আউটলেটের কাস্টমার কমপ্লেন লেখার অ্যাপ। বারকোড দিলে প্রোডাক্টের তথ্য বসে, ১০টা ছবি রাখা যায়, PDF আর Excel রিপোর্ট নামানো যায়।
 
 ## GitHub-এ চালু করা

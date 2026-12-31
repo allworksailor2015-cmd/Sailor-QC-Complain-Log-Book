@@ -1,5 +1,5 @@
 // Offline: the app opens without internet after the first visit. Change the number after every update.
-const CACHE='sailor-complain-book-v1';
+const CACHE='sailor-complain-book-v2';
 const FILES=['./','index.html','store.js','manifest.json','fonts.css','jspdf.umd.min.js','exceljs.min.js','xlsx.full.min.js','icon-180.png','icon-192.png','icon-512.png','bn-400.woff2','bn-600.woff2','bn-700.woff2','en-400.woff2','en-600.woff2','en-700.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('sailor-complain-book-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
