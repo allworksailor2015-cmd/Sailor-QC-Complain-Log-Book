@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Outlet Complain Log Book",
+  "short_name": "Complain Book",
+  "description": "Customer complain log book for outlets, with PDF and Excel reports.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef0f6",
+  "theme_color": "#2b2e43",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
